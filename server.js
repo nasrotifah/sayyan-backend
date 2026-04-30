@@ -12,6 +12,7 @@ app.use(express.json());
 const API_KEY = process.env.API_KEY;
 
 app.post("/check-url", async (req, res) => {
+   console.log("BODY:", req.body);   
   try {
     const { url } = req.body;
 
